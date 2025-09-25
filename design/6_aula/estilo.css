@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Estilos gerais para o body */
+
+body{
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+div {
+    width: 250px;
+    height: 150px;
+    margin: 30px auto;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    color: #333;
+}
+
+h2{
+    font-size: 1.2rem;
+}
+
+.caixa-rgba {
+    background-color: rgba(0, 100, 255, 0.7);
+
+}
+
+.caixa-box-shadow {
+    background-color: #3498db;
+    box-shadow: 5px 5px 10px#000000;
+}
+
+.caixa-sombra-suave {
+    background-color: #2ecc71;
+    box-shadow: 0 0 15px 2px rgba(0, 0, 0, 0.4);
+}
